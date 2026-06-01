@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KanBan Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+
+        <h1 id="head">KanBan Board</h1>
+
+        <div id="k-board">
+            <div id="card-1" class="card" data-status="todo">
+                <h1>ToDo</h1>
+                <div class="task-cont" style="height:200px; overflow-y: auto; scrollbar-width: none;"></div>
+                <div id="btn-cont">
+                    <button class="btn">+Add Task</button>
+                </div>
+            </div>
+
+            <div id="card-2" class="card" data-status="inprogress">
+                <h1>In Progress</h1>
+                <div class="task-cont" style="height:200px; overflow-y: auto;scrollbar-width: none;"></div>
+                <div id="btn-cont">
+                    <button class="btn">+Add Task</button>
+                </div>
+            </div>
+
+            <div id="card-3" class="card" data-status="done">
+                <h1>Done</h1>
+                <div class="task-cont"style="height:200px; overflow-y: auto;scrollbar-width: none;"></div>
+                <div id="btn-cont">
+                    <button class="btn">+Add Task</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

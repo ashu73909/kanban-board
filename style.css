@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    padding: 24px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: black;
+    color:whitesmoke;
+}
+#head{
+    color:rgb(226, 226, 105);
+    margin-bottom:20px;
+    font-size: 80px;
+}
+/* ------------------------containers-------------------------------------------------- */
+#container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:100px;
+}
+#k-board{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.card{
+    display: flex;
+    flex-direction: column;
+    border:2px solid rgb(226, 226, 105);
+    border-radius: 8px;
+    padding: 20px;
+    text-align: left;
+    background-color: rgb(59, 57, 57);
+}
+.card.dragOver{
+    border:2px dashed #facc15;
+}
+#btn-cont {
+    display: flex;
+    width: 300px;  /* Example container width */
+    height: 40px;  /* Example container height */
+}
+.btn{
+    flex:1;
+    text-align: center;
+    border-radius:6px;
+    border: none;
+    background: rgb(226, 226, 105);
+    font-weight: bolder;
+    font-size: large;
+    transition: transform 0.3s ease; 
+    cursor: pointer;
+}
+.btn:hover{
+    transform: scale(1.075);
+}
+
+.task{
+    background:#27272a;
+    color: white;
+    padding:10px;
+    margin-bottom:10px ;
+    border-radius: 10px;
+    cursor: grab;
+    transition: 0.3s;
+    border: 1px solid transparent;
+}
+.task:hover{
+    border-color: #facc15;
+    transform: translateY(-2px);
+}
+.task.dragging{
+    opacity: 0.5;
+    color: red;
+}
